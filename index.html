@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f2f28">
+<title>ديوان القلب — مدائح النبي ﷺ وأشعار الإمام الشافعي</title>
+<meta name="description" content="مكتبة عربية للسماع: مدائح النبي ﷺ وأشعار الإمام الشافعي، بتسجيلات حقيقية تُبَث من الإنترنت، والكلمات على الشاشة أثناء السماع.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f2f28'/%3E%3Cpath d='M40 16a16 16 0 1 0 0 32 13 13 0 1 1 0-32z' fill='%23d8b26a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f1e4;
+  --paper-2:#efe6d3;
+  --card:#fffdf7;
+  --ink:#22190f;
+  --ink-soft:#5b4c39;
+  --green:#0f2f28;
+  --green-2:#17453a;
+  --gold:#b98a3c;
+  --gold-2:#d8b26a;
+  --line:#e2d6bd;
+  --shadow:0 10px 30px rgba(52,36,14,.10);
+  --r:20px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(900px 420px at 90% -10%, rgba(216,178,106,.35), transparent 60%),
+    radial-gradient(700px 380px at 0% 0%, rgba(23,69,58,.14), transparent 55%),
+    var(--paper);
+  color:var(--ink);
+  font-family:"Cairo","Segoe UI",Tahoma,system-ui,sans-serif;
+  font-size:16px;line-height:1.7;min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:600px;margin:0 auto;padding:16px 16px 120px}
+h1,h2,h3{margin:0;font-weight:700;line-height:1.4}
+p{margin:0}
+button{font-family:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.muted{color:var(--ink-soft)}
+
+/* header */
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:6px 0 14px}
+.brand{display:flex;align-items:center;gap:11px}
+.mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(150deg,var(--green-2),var(--green));display:grid;place-items:center;box-shadow:var(--shadow)}
+.mark svg{width:24px;height:24px}
+.brand h1{font-size:22px;letter-spacing:0}
+.brand small{display:block;font-size:12px;color:var(--ink-soft);margin-top:-4px}
+.about-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;font-size:15px;color:var(--ink-soft)}
+
+/* tabs */
+.tabs{display:flex;gap:8px;margin:14px 0 16px;overflow:auto;padding-bottom:2px}
+.tab{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:14px;color:var(--ink-soft);white-space:nowrap}
+.tab.on{background:var(--green);border-color:var(--green);color:#fdf8ee;font-weight:600}
+
+/* cards */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 12px;margin-bottom:12px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:flex-start;transition:transform .15s ease}
+.card:active{transform:scale(.99)}
+.card .play{flex:0 0 46px;width:46px;height:46px;border-radius:50%;background:linear-gradient(150deg,var(--gold-2),var(--gold));display:grid;place-items:center;color:#2a1e0c;box-shadow:0 6px 14px rgba(185,138,60,.35)}
+.card .play svg{width:18px;height:18px}
+.card .body{flex:1;min-width:0}
+.card h3{font-family:"Amiri",serif;font-size:20px}
+.card .sub{font-size:13px;color:var(--ink-soft);margin-top:-2px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11.5px;color:var(--ink-soft)}
+.chip{border:1px solid var(--line);background:var(--paper-2);border-radius:999px;padding:2px 9px}
+.badge{background:rgba(15,47,40,.07);border-color:transparent;color:var(--green-2);font-weight:600}
+
+/* player sheet */
+.sheet{position:fixed;inset:0;z-index:40;background:var(--paper);display:none;overflow:auto;-webkit-overflow-scrolling:touch}
+.sheet.open{display:block}
+.sheet .inner{max-width:600px;margin:0 auto;padding:14px 16px 140px}
+.sheet-top{display:flex;align-items:center;justify-content:space-between;gap:10px;position:sticky;top:0;background:linear-gradient(var(--paper) 70%,transparent);padding:6px 0 10px;z-index:2}
+.icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;color:var(--ink-soft)}
+.sheet-title{font-family:"Amiri",serif;font-size:26px;line-height:1.35;margin-top:6px}
+.sheet-sub{font-size:13.5px;color:var(--ink-soft)}
+.byline{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px;font-size:12px}
+
+/* controls */
+.controls{display:flex;align-items:center;justify-content:center;gap:18px;margin:18px 0 6px}
+.big{width:70px;height:70px;border-radius:50%;background:linear-gradient(150deg,var(--gold-2),var(--gold));display:grid;place-items:center;box-shadow:0 10px 24px rgba(185,138,60,.35);color:#2a1e0c}
+.big svg{width:26px;height:26px}
+.skip{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;color:var(--ink-soft);font-size:12px;font-weight:600}
+.bar{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:11.5px;color:var(--ink-soft)}
+.rail{position:relative;flex:1;height:6px;border-radius:99px;background:var(--paper-2);overflow:hidden}
+.rail i{position:absolute;inset-inline-start:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-2));border-radius:99px}
+.trackline{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:var(--ink-soft);margin-top:10px}
+.trackline button{font-size:12px;color:var(--green-2);border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--card)}
+
+/* text */
+.poem{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}
+.poem-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px}
+.poem-head h3{font-family:"Amiri",serif;font-size:19px}
+.poem-head span{font-size:11.5px;color:var(--ink-soft);white-space:nowrap}
+.bayt{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative;padding:7px 0;border-bottom:1px dashed rgba(226,214,189,.7)}
+.bayt:last-child{border-bottom:0}
+.bayt span{font-family:"Amiri",serif;font-size:19px;line-height:2;text-align:center}
+.bayt::after{content:"";position:absolute;inset-inline-start:50%;top:12%;bottom:12%;width:1px;background:var(--line)}
+.note{background:var(--paper-2);border:1px solid var(--line);border-radius:14px;padding:11px 13px;font-size:12.5px;color:var(--ink-soft);margin-top:14px;line-height:1.75}
+
+/* mini player */
+.mini{position:fixed;inset-inline:0;bottom:0;z-index:30;display:none;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(247,241,228,.9) 22%)}
+.mini.on{display:block}
+.mini-in{max-width:600px;margin:0 auto;background:var(--green);color:#f7f1e4;border-radius:18px;padding:10px 12px;display:flex;align-items:center;gap:12px;box-shadow:0 14px 30px rgba(15,47,40,.28)}
+.mini-in .t{flex:1;min-width:0}
+.mini-in b{font-family:"Amiri",serif;font-size:16px;font-weight:400;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini-in small{font-size:11px;opacity:.75}
+.mini-in .pp{width:38px;height:38px;border-radius:50%;background:var(--gold-2);color:#2a1e0c;display:grid;place-items:center}
+.mini-in .pp svg{width:16px;height:16px}
+
+/* about */
+.modal{position:fixed;inset:0;z-index:50;background:rgba(34,25,15,.45);display:none;align-items:flex-end}
+.modal.open{display:flex}
+.modal .box{background:var(--paper);width:100%;max-width:600px;margin:0 auto;border-radius:24px 24px 0 0;padding:18px 18px calc(24px + env(safe-area-inset-bottom));max-height:88vh;overflow:auto}
+.modal h2{font-family:"Amiri",serif;font-size:22px;margin-bottom:8px}
+.modal p{font-size:13.5px;color:var(--ink-soft);margin-bottom:10px}
+.modal a{color:var(--green-2)}
+.modal .row{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;padding:8px 0;border-bottom:1px solid var(--line)}
+.spacer{height:6px}
+.empty{text-align:center;color:var(--ink-soft);font-size:14px;padding:40px 10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <div class="mark">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M15.5 3.5a8.5 8.5 0 1 0 0 17 6.8 6.8 0 1 1 0-17z" fill="#d8b26a"/><circle cx="18.4" cy="7" r="1.3" fill="#d8b26a"/></svg>
+      </div>
+      <div>
+        <h1>ديوان القلب</h1>
+        <small>مدائح النبي ﷺ وأشعار الإمام الشافعي</small>
+      </div>
+    </div>
+    <button class="about-btn" id="aboutBtn" aria-label="عن التطبيق">؟</button>
+  </header>
+
+  <div class="tabs" id="tabs">
+    <button class="tab on" data-cat="all">الكل</button>
+    <button class="tab" data-cat="madih">مديح النبي ﷺ</button>
+    <button class="tab" data-cat="sheir">شعر وحكم</button>
+  </div>
+
+  <div id="list"></div>
+</div>
+
+<!-- player -->
+<section class="sheet" id="sheet">
+  <div class="inner">
+    <div class="sheet-top">
+      <button class="icon-btn" id="closeSheet" aria-label="رجوع">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button class="icon-btn" id="sheetAbout" aria-label="عن التسجيل">؟</button>
+    </div>
+    <div class="sheet-title" id="sTitle"></div>
+    <div class="sheet-sub" id="sSub"></div>
+    <div class="byline" id="sByline"></div>
+
+    <div class="controls">
+      <button class="skip" id="back10">‎-١٠‎</button>
+      <button class="big" id="toggle" aria-label="تشغيل">
+        <svg id="icoPlay" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        <svg id="icoPause" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+      </button>
+      <button class="skip" id="fwd10">‎+١٠‎</button>
+    </div>
+
+    <div class="bar">
+      <span id="cur">٠:٠٠</span>
+      <div class="rail" id="rail"><i id="fill"></i></div>
+      <span id="tot">٠:٠٠</span>
+    </div>
+    <div class="trackline">
+      <span id="trackLbl"></span>
+      <button id="nextTrack" style="display:none">المقطع اللي بعده</button>
+    </div>
+
+    <div id="poems"></div>
+  </div>
+</section>
+
+<!-- mini -->
+<div class="mini" id="mini">
+  <div class="mini-in">
+    <button class="pp" id="miniToggle" aria-label="تشغيل/إيقاف">
+      <svg id="miniPlay" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      <svg id="miniPause" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+    <div class="t" id="miniOpen">
+      <b id="mTitle">—</b>
+      <small id="mSub">—</small>
+    </div>
+  </div>
+</div>
+
+<!-- about -->
+<div class="modal" id="aboutModal">
+  <div class="box">
+    <h2>عن التطبيق</h2>
+    <p>مكتبة صغيرة تجمع اللي بتحبه: مدائح النبي ﷺ، وأشعار الإمام الشافعي. تختار القصيدة، تسمعها، والكلمات قدامك على الشاشة.</p>
+    <p><b>الصوت بيتبث من الإنترنت مباشرة</b> من أرشيف الإنترنت (archive.org)، ومفيش أي تسجيل بيتحمّل أو بيتخزن على تليفونك. عشان كده محتاج نت وقت السماع.</p>
+    <p>التسجيلات كلها لمُنشدين وقرّاء حقيقيين، ومفيش أي صوت صناعي. ونص كل قصيدة مأخوذ من ويكي مصدر.</p>
+    <div id="srcList"></div>
+    <div class="spacer"></div>
+    <p style="font-size:12.5px">ملاحظة أمانة: كلمات القصائد مكتوبة من المصدر المكتوب، وبعض التسجيلات القديمة ممكن يكون فيها اختلاف بسيط في الترتيب أو زيادة أبيات.</p>
+    <button class="tab" style="width:100%;margin-top:12px" id="closeAbout">تمام</button>
+  </div>
+</div>
+
+<audio id="audio" preload="none" crossorigin="anonymous"></audio>
+
+<script src="poems.js"></script>
+<script>
+(function(){
+  var CATS = {madih:"مديح", sheir:"شعر وحكم"};
+  var audio = document.getElementById('audio');
+  var state = {item:null, track:0, playing:false};
+  var listEl = document.getElementById('list');
+  var curCat = 'all';
+
+  function fmt(s){
+    if(!isFinite(s)||s<0) s=0;
+    var m=Math.floor(s/60), sec=Math.floor(s%60);
+    var ar=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+    var f=function(n){return String(n).split('').map(function(d){return ar[+d]}).join('')};
+    return f(m)+':'+(sec<10?'٠':'')+f(sec);
+  }
+  function durText(s){var m=Math.round(s/60);return m+' دقيقة';}
+
+  function render(){
+    listEl.innerHTML='';
+    var items = LIB.filter(function(x){return curCat==='all'||x.cat===curCat});
+    items.forEach(function(it){
+      var c=document.createElement('article');
+      c.className='card';
+      c.innerHTML =
+        '<div class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>'+
+        '<div class="body">'+
+          '<h3>'+it.title+'</h3>'+
+          '<div class="sub">'+it.sub+'</div>'+
+          '<div class="meta">'+
+            '<span class="chip badge">'+it.poet+'</span>'+
+            '<span class="chip">'+it.reciter+'</span>'+
+            '<span class="chip">'+durText(it.dur)+'</span>'+
+            (it.tracks.length>1?'<span class="chip">'+it.tracks.length+' مقاطع</span>':'')+
+          '</div>'+
+        '</div>';
+      c.addEventListener('click',function(){open(it,0,true)});
+      listEl.appendChild(c);
+    });
+  }
+
+  function open(item, trackIdx, autoplay){
+    state.item=item; state.track=trackIdx||0;
+    document.getElementById('sTitle').textContent=item.title;
+    document.getElementById('sSub').textContent=item.sub;
+    document.getElementById('sByline').innerHTML =
+      '<span class="chip badge">'+item.poet+'</span><span class="chip">'+item.reciter+'</span><span class="chip" id="durChip">'+durText(item.dur)+'</span>';
+    // poems
+    var box=document.getElementById('poems'); box.innerHTML='';
+    item.poems.forEach(function(p){
+      var d=document.createElement('div'); d.className='poem';
+      var h='<div class="poem-head"><h3>'+p.title+'</h3><span>'+p.by+'</span></div>';
+      var rows=p.lines.map(function(l){
+        return '<div class="bayt"><span>'+l[0]+'</span><span>'+l[1]+'</span></div>';
+      }).join('');
+      d.innerHTML=h+rows;
+      box.appendChild(d);
+    });
+    if(item.note){
+      var n=document.createElement('div'); n.className='note'; n.textContent=item.note; box.appendChild(n);
+    }
+    // track controls
+    var nt=document.getElementById('nextTrack');
+    document.getElementById('trackLbl').textContent = item.tracks.length>1
+      ? ('المقطع '+(state.track+1)+' من '+item.tracks.length+' — '+item.tracks[state.track].label)
+      : (item.tracks[0].label||'');
+    nt.style.display = item.tracks.length>1 ? 'inline-block':'none';
+    nt.textContent = 'المقطع اللي بعده';
+    loadTrack(autoplay);
+    document.getElementById('sheet').classList.add('open');
+    document.body.style.overflow='hidden';
+    window.scrollTo(0,0);
+  }
+
+  function loadTrack(autoplay){
+    var t=state.item.tracks[state.track];
+    audio.src=t.url;
+    audio.load();
+    document.getElementById('tot').textContent=fmt(t.dur);
+    document.getElementById('fill').style.width='0%';
+    document.getElementById('cur').textContent='٠:٠٠';
+    if(autoplay) play();
+    updateMini();
+  }
+
+  function play(){
+    var p=audio.play();
+    if(p&&p.catch) p.catch(function(){});
+  }
+  function pause(){ audio.pause(); }
+
+  audio.addEventListener('play',function(){state.playing=true;syncIcons();updateMini()});
+  audio.addEventListener('pause',function(){state.playing=false;syncIcons();updateMini()});
+  audio.addEventListener('timeupdate',function(){
+    var d=audio.duration|| (state.item? state.item.tracks[state.track].dur:0);
+    var pct=d? (audio.currentTime/d*100):0;
+    document.getElementById('fill').style.width=pct+'%';
+    document.getElementById('cur').textContent=fmt(audio.currentTime);
+    if(d) document.getElementById('tot').textContent=fmt(d);
+  });
+  audio.addEventListener('ended',function(){
+    if(state.item && state.track < state.item.tracks.length-1){
+      state.track++; loadTrack(true);
+      document.getElementById('trackLbl').textContent='المقطع '+(state.track+1)+' من '+state.item.tracks.length+' — '+state.item.tracks[state.track].label;
+    } else { state.playing=false; syncIcons(); updateMini(); }
+  });
+  audio.addEventListener('error',function(){
+    if(audio.src) document.getElementById('trackLbl').textContent='مش قادر أجيب الصوت — اتأكد من النت وجرب تاني';
+  });
+
+  function syncIcons(){
+    var on=state.playing;
+    document.getElementById('icoPlay').style.display=on?'none':'block';
+    document.getElementById('icoPause').style.display=on?'block':'none';
+    document.getElementById('miniPlay').style.display=on?'none':'block';
+    document.getElementById('miniPause').style.display=on?'block':'none';
+  }
+
+  function updateMini(){
+    var mini=document.getElementById('mini');
+    var sheetOpen=document.getElementById('sheet').classList.contains('open');
+    if(state.item && state.playing && !sheetOpen){
+      mini.classList.add('on');
+      document.getElementById('mTitle').textContent=state.item.title;
+      document.getElementById('mSub').textContent=state.item.poet+' · '+state.item.reciter;
+    } else {
+      mini.classList.remove('on');
+    }
+  }
+
+  // events
+  document.getElementById('toggle').addEventListener('click',function(){ state.playing?pause():play(); });
+  document.getElementById('miniToggle').addEventListener('click',function(){ state.playing?pause():play(); });
+  document.getElementById('miniOpen').addEventListener('click',function(){
+    if(state.item){ document.getElementById('sheet').classList.add('open'); document.body.style.overflow='hidden'; updateMini(); }
+  });
+  document.getElementById('closeSheet').addEventListener('click',function(){
+    document.getElementById('sheet').classList.remove('open');
+    document.body.style.overflow=''; updateMini();
+  });
+  document.getElementById('back10').addEventListener('click',function(){ audio.currentTime=Math.max(0,audio.currentTime-10); });
+  document.getElementById('fwd10').addEventListener('click',function(){ audio.currentTime=Math.min((audio.duration||0),audio.currentTime+10); });
+  document.getElementById('nextTrack').addEventListener('click',function(){
+    if(!state.item||state.item.tracks.length<2) return;
+    state.track=(state.track+1)%state.item.tracks.length;
+    document.getElementById('trackLbl').textContent='المقطع '+(state.track+1)+' من '+state.item.tracks.length+' — '+state.item.tracks[state.track].label;
+    loadTrack(true);
+  });
+  document.getElementById('rail').addEventListener('click',function(e){
+    var r=this.getBoundingClientRect();
+    var x=(e.clientX-r.left)/r.width; if(document.dir==='rtl') x=1-x;
+    var d=audio.duration||0; if(d) audio.currentTime=Math.max(0,Math.min(d,x*d));
+  });
+  document.querySelectorAll('.tab[data-cat]').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.tab[data-cat]').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on'); curCat=b.dataset.cat; render();
+    });
+  });
+  // about
+  var about=document.getElementById('aboutModal');
+  function openAbout(){
+    var s=document.getElementById('srcList'); s.innerHTML='';
+    var seen={};
+    LIB.forEach(function(it){
+      if(seen[it.src]) return; seen[it.src]=1;
+      var d=document.createElement('div'); d.className='row';
+      d.innerHTML='<span>'+it.poet+'</span><a href="'+it.src+'" target="_blank" rel="noopener">المصدر على archive.org</a>';
+      s.appendChild(d);
+    });
+    about.classList.add('open');
+  }
+  document.getElementById('aboutBtn').addEventListener('click',openAbout);
+  document.getElementById('sheetAbout').addEventListener('click',openAbout);
+  document.getElementById('closeAbout').addEventListener('click',function(){about.classList.remove('open')});
+  about.addEventListener('click',function(e){if(e.target===about) about.classList.remove('open')});
+
+  render();
+})();
+</script>
+</body>
+</html>
